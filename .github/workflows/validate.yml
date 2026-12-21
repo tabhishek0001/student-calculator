@@ -32,13 +32,13 @@ jobs:
       - name: Check SEO landing pages
         run: |
           for page in scientific-calculator matrix-calculator equation-solver statistics-calculator number-system-converter unit-converter percentage-calculator cgpa-gpa-calculator physics-calculator chemistry-calculator; do
-            test -s "tools/$page/index.html"
-            grep -qi '<meta name="description"' "tools/$page/index.html"
-            grep -qi '<meta name="robots" content="index,follow' "tools/$page/index.html"
-            grep -q 'application/ld+json' "tools/$page/index.html"
-            grep -q "https://www.docsansar.com/tools/student-calculator/tools/$page/" "tools/$page/index.html"
+            test -s "$page/index.html"
+            grep -qi '<meta name="description"' "$page/index.html"
+            grep -qi '<meta name="robots" content="index,follow' "$page/index.html"
+            grep -q 'application/ld+json' "$page/index.html"
+            grep -q "https://www.docsansar.com/tools/student-calculator/${page}/" "$page/index.html"
           done
-          test -s tools/index.html
+          test -s calculators/index.html
           test -s assets/css/seo.css
           test -s sitemap.xml
-          grep -q 'https://www.docsansar.com/tools/student-calculator/tools/percentage-calculator/' sitemap.xml
+          grep -q 'https://www.docsansar.com/tools/student-calculator/percentage-calculator/' sitemap.xml
