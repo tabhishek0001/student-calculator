@@ -36,6 +36,9 @@ jobs:
             grep -qi '<meta name="description"' "tools/$page/index.html"
             grep -qi '<meta name="robots" content="index,follow' "tools/$page/index.html"
             grep -q 'application/ld+json' "tools/$page/index.html"
+            grep -q "https://www.docsansar.com/tools/student-calculator/tools/$page/" "tools/$page/index.html"
           done
           test -s tools/index.html
           test -s assets/css/seo.css
+          test -s sitemap.xml
+          grep -q 'https://www.docsansar.com/tools/student-calculator/tools/percentage-calculator/' sitemap.xml
