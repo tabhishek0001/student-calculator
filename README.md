@@ -2,10 +2,25 @@
 
 A free, browser-first calculator toolkit for students. All calculations run locally in your browser; no account or server upload is required.
 
+## Available calculators
+
+- [Scientific calculator](tools/scientific-calculator/)
+- [Matrix calculator](tools/matrix-calculator/)
+- [Equation solver](tools/equation-solver/)
+- [Statistics calculator](tools/statistics-calculator/)
+- [Number system converter](tools/number-system-converter/)
+- [Unit converter](tools/unit-converter/)
+- [Percentage calculator](tools/percentage-calculator/)
+- [CGPA / GPA calculator](tools/cgpa-gpa-calculator/)
+- [Physics calculator](tools/physics-calculator/)
+- [Chemistry calculator](tools/chemistry-calculator/)
+
+Browse the [complete calculator directory](tools/).
+
 ## Development
 
 Open `index.html` in a modern browser or serve this folder with any static HTTP server.
 
-## Planned tools
+## SEO pages
 
-Scientific calculator, matrix operations, equation solver, statistics, number-system conversion, unit conversion, percentage, CGPA/GPA, and physics/chemistry helpers.
+Each calculator has a static, crawlable landing page with a unique title, description, explanatory content, examples, FAQs and links to the interactive calculator. Configure absolute canonical URLs and an absolute-URL sitemap after confirming the production hostname and GitHub Pages base path.
